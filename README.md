@@ -1,15 +1,8 @@
-# Hi, I'm Emelie 
-
-I'm a software developer based in Sweden.  
-
-### My GitHub Contributions
-
-![Cotton Candy Clouds](https://cute-heatmap.vercel.app/api/heatmap?user=Emmyme&color=berry&shape=sparkles)
-
-*Check out my cute heatmap project [here](https://github.com/Emmyme/cute-heatmap)*
-
-## Connect With Me
-[![LinkedIn](https://img.shields.io/badge/✦%20LinkedIn-6CAFE1?style=for-the-badge&logoColor=FFFFFF)](https://www.linkedin.com/in/emelie-berg-3794b8258)
-[![Portfolio](https://img.shields.io/badge/✿%20Portfolio-FF69B4?style=for-the-badge&logoColor=FFFFFF)](https://emelieberg.dev/) 
-
-
+<a href="https://emelieberg.dev">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emmyme/Emmyme/output/seal-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Emmyme/Emmyme/output/seal-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emmyme/Emmyme/output/seal-dark.svg">
+    <img alt="Hi, I'm Emelie, a software developer based in Sweden. I'm building Nerla, a workspace for teams, and Marevus, for marine protected areas. I build with TypeScript, JavaScript, Python and more." src="https://raw.githubusercontent.com/Emmyme/Emmyme/output/seal-light.svg">
+  </picture>
+</a>
